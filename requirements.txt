@@ -1,0 +1,37 @@
+
+# Core dependencies
+python-dotenv==1.0.0
+
+# LLM and NLP
+transformers==4.36.0
+torch==2.1.0
+sentence-transformers==2.2.2
+
+# Vector database
+faiss-cpu==1.7.4
+
+# Databases
+pandas==2.1.0
+
+# PDF handling
+PyPDF2==3.0.1
+
+# Web framework
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+
+# Chat interface
+streamlit==1.29.0
+
+# Utilities
+python-multipart==0.0.6
+
+# Logging and monitoring
+python-json-logger==2.0.7
+
+# Development dependencies (optional)
+pytest==7.4.3
+black==23.12.0
+flake8==6.1.0
+mypy==1.7.1
