@@ -448,7 +448,7 @@ Contributions welcome! Areas for improvement:
 - Performance optimizations
 - Additional LLM models
 
-## 📞 Support - 8197736731
+## 📞 Support
 
 For issues or questions:
 1. Check troubleshooting section
